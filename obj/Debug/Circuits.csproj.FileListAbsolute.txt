@@ -1,0 +1,55 @@
+H:\COMPX102\102-2023\Circuits\Circuits\bin\Debug\Circuits.exe.config
+H:\COMPX102\102-2023\Circuits\Circuits\bin\Debug\Circuits.exe
+H:\COMPX102\102-2023\Circuits\Circuits\bin\Debug\Circuits.pdb
+H:\COMPX102\102-2023\Circuits\Circuits\obj\Debug\Circuits.csproj.AssemblyReference.cache
+H:\COMPX102\102-2023\Circuits\Circuits\obj\Debug\Circuits.csproj.SuggestedBindingRedirects.cache
+H:\COMPX102\102-2023\Circuits\Circuits\obj\Debug\Circuits.Form1.resources
+H:\COMPX102\102-2023\Circuits\Circuits\obj\Debug\Circuits.Properties.Resources.resources
+H:\COMPX102\102-2023\Circuits\Circuits\obj\Debug\Circuits.csproj.GenerateResource.cache
+H:\COMPX102\102-2023\Circuits\Circuits\obj\Debug\Circuits.csproj.CoreCompileInputs.cache
+H:\COMPX102\102-2023\Circuits\Circuits\obj\Debug\Circuits.exe
+H:\COMPX102\102-2023\Circuits\Circuits\obj\Debug\Circuits.pdb
+H:\COMPX102\102-2023\Circuits-Template-2023\Circuits\bin\Debug\Circuits.exe.config
+H:\COMPX102\102-2023\Circuits-Template-2023\Circuits\bin\Debug\Circuits.exe
+H:\COMPX102\102-2023\Circuits-Template-2023\Circuits\bin\Debug\Circuits.pdb
+H:\COMPX102\102-2023\Circuits-Template-2023\Circuits\obj\Debug\Circuits.csproj.AssemblyReference.cache
+H:\COMPX102\102-2023\Circuits-Template-2023\Circuits\obj\Debug\Circuits.csproj.SuggestedBindingRedirects.cache
+H:\COMPX102\102-2023\Circuits-Template-2023\Circuits\obj\Debug\Circuits.Form1.resources
+H:\COMPX102\102-2023\Circuits-Template-2023\Circuits\obj\Debug\Circuits.Properties.Resources.resources
+H:\COMPX102\102-2023\Circuits-Template-2023\Circuits\obj\Debug\Circuits.csproj.GenerateResource.cache
+H:\COMPX102\102-2023\Circuits-Template-2023\Circuits\obj\Debug\Circuits.csproj.CoreCompileInputs.cache
+H:\COMPX102\102-2023\Circuits-Template-2023\Circuits\obj\Debug\Circuits.exe
+H:\COMPX102\102-2023\Circuits-Template-2023\Circuits\obj\Debug\Circuits.pdb
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-Template-2023\Circuits\bin\Debug\Circuits.exe.config
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-Template-2023\Circuits\bin\Debug\Circuits.exe
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-Template-2023\Circuits\bin\Debug\Circuits.pdb
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-Template-2023\Circuits\obj\Debug\Circuits.csproj.AssemblyReference.cache
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-Template-2023\Circuits\obj\Debug\Circuits.exe.config
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-Template-2023\Circuits\obj\Debug\Circuits.Form1.resources
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-Template-2023\Circuits\obj\Debug\Circuits.Properties.Resources.resources
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-Template-2023\Circuits\obj\Debug\Circuits.csproj.GenerateResource.cache
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-Template-2023\Circuits\obj\Debug\Circuits.csproj.CoreCompileInputs.cache
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-Template-2023\Circuits\obj\Debug\Circuits.exe
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-Template-2023\Circuits\obj\Debug\Circuits.pdb
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits\Circuits\bin\Debug\Circuits.exe.config
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits\Circuits\bin\Debug\Circuits.exe
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits\Circuits\bin\Debug\Circuits.pdb
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits\Circuits\obj\Debug\Circuits.csproj.AssemblyReference.cache
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits\Circuits\obj\Debug\Circuits.Form1.resources
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits\Circuits\obj\Debug\Circuits.Properties.Resources.resources
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits\Circuits\obj\Debug\Circuits.csproj.GenerateResource.cache
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits\Circuits\obj\Debug\Circuits.csproj.CoreCompileInputs.cache
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits\Circuits\obj\Debug\Circuits.exe
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits\Circuits\obj\Debug\Circuits.pdb
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits\Circuits\obj\Debug\Circuits.exe.config
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-FinalSubmission\Circuits\bin\Debug\Circuits.exe.config
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-FinalSubmission\Circuits\bin\Debug\Circuits.exe
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-FinalSubmission\Circuits\bin\Debug\Circuits.pdb
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-FinalSubmission\Circuits\obj\Debug\Circuits.csproj.AssemblyReference.cache
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-FinalSubmission\Circuits\obj\Debug\Circuits.exe.config
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-FinalSubmission\Circuits\obj\Debug\Circuits.Form1.resources
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-FinalSubmission\Circuits\obj\Debug\Circuits.Properties.Resources.resources
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-FinalSubmission\Circuits\obj\Debug\Circuits.csproj.GenerateResource.cache
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-FinalSubmission\Circuits\obj\Debug\Circuits.csproj.CoreCompileInputs.cache
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-FinalSubmission\Circuits\obj\Debug\Circuits.exe
+C:\Users\tinno\OneDrive - The University of Waikato\Compx102\Assignment 1\Circuits-FinalSubmission\Circuits\obj\Debug\Circuits.pdb
